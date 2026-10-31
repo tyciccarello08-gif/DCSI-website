@@ -24,18 +24,19 @@ export const CONTACT = {
   mapEmbedUrl:
     "https://maps.google.com/maps?q=128+W+Lutz+Lake+Fern+Rd,+Lutz,+FL+33548&output=embed",
   /**
-   * SET THIS: paste the "Get more reviews" short link from the Google Business
-   * Profile dashboard (looks like https://g.page/r/XXXXXXXX/review). Until it is
-   * filled in, every review call-to-action stays hidden rather than linking nowhere.
+   * Opens the Google "write a review" box for the DCSI Inc. listing. Built from
+   * the listing's Place ID (ChIJuQ0uUfjOwogRb-ZGN08hGQA, via Google's Place ID
+   * Finder) so it works without Business Profile access. Swap in the dashboard's
+   * "Get more reviews" g.page link if that access is recovered — either works.
+   * Empty hides every review call-to-action rather than linking nowhere.
    */
-  googleReviewUrl: "",
+  googleReviewUrl: "https://search.google.com/local/writereview?placeid=ChIJuQ0uUfjOwogRb-ZGN08hGQA",
   /**
-   * SET THIS: the public link to the Google Business Profile — the page where
-   * people *read* the reviews (Share → copy link on the Maps listing). Different
-   * from googleReviewUrl above, which opens the "write a review" box. The star
-   * rating badge links here; until it's set, the badge falls back to mapsUrl.
+   * The public Maps listing — where people *read* the reviews. Different from
+   * googleReviewUrl above, which opens the "write a review" box. The star rating
+   * badge links here; when empty, the badge falls back to mapsUrl.
    */
-  googleProfileUrl: "",
+  googleProfileUrl: "https://maps.google.com/?cid=7073498531292783",
 };
 
 /**
@@ -138,19 +139,20 @@ export const PRICING: PriceBand[] = [
 export const HAS_PRICING = PRICING.some((p) => p.low !== null && p.high !== null);
 
 /**
- * SET THESE from the live Google Business Profile once reviews accumulate.
+ * Copied by hand from the public Google Maps listing (DCSI Inc., 128 W Lutz Lake
+ * Fern Rd) — last checked 2026-10-31.
  *
- * Left null deliberately. AggregateRating markup must reflect ratings actually
- * displayed and verifiable — inventing a score or a count is both a Google
- * structured-data violation (manual action risk) and a straightforward
- * misrepresentation. The schema block stays out of the page until these are real.
+ * AggregateRating markup must reflect ratings actually displayed and verifiable —
+ * inventing a score or a count is both a Google structured-data violation (manual
+ * action risk) and a straightforward misrepresentation. Only ever copy these from
+ * the live listing.
  *
  * Update the count whenever it moves materially; a stale count is fine, a fake
  * one is not.
  */
 export const REVIEWS = {
-  ratingValue: null as number | null,
-  reviewCount: null as number | null,
+  ratingValue: 4.5 as number | null,
+  reviewCount: 8 as number | null,
 };
 
 export const HAS_AGGREGATE_RATING =
