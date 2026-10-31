@@ -1,7 +1,8 @@
 "use client";
 
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
+import { isChunkLoadError, reloadOnceForChunkError } from "@/lib/chunkReload";
 
 export default function Error({
   error,
@@ -10,9 +11,21 @@ export default function Error({
   error: Error & { digest?: string };
   reset: () => void;
 }) {
+  // Same chunk-failure recovery as app/global-error.tsx.
+  const [recovering, setRecovering] = useState(() => isChunkLoadError(error));
+
   useEffect(() => {
     console.error(error);
+    if (isChunkLoadError(error) && !reloadOnceForChunkError()) setRecovering(false);
   }, [error]);
+
+  if (recovering) {
+    return (
+      <div className="min-h-screen flex items-center justify-center px-4">
+        <p className="font-inter text-text-secondary text-sm">Loading…</p>
+      </div>
+    );
+  }
 
   return (
     <div className="min-h-screen flex items-center justify-center px-4">
