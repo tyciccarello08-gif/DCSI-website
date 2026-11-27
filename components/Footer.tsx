@@ -230,6 +230,17 @@ export default function Footer() {
             Serving {CONTACT.serviceArea}
             {LICENSE.number ? ` · ${LICENSE.label} ${LICENSE.number}` : ""}
           </p>
+          <p className="text-text-secondary text-xs font-inter">
+            Site by{" "}
+            <a
+              href="https://citruscoastweb.com"
+              target="_blank"
+              rel="noopener"
+              className="hover:text-accent transition-colors"
+            >
+              citruscoastweb
+            </a>
+          </p>
         </div>
       </div>
     </footer>
