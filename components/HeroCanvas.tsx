@@ -1,12 +1,16 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import * as THREE from "three";
 
 export default function HeroCanvas() {
   // Pass an existing <canvas> element directly to Three.js so we never
   // call appendChild / removeChild — React owns the DOM node.
   const canvasRef = useRef<HTMLCanvasElement>(null);
+  // True when the browser can't give us a WebGL context (old phones, some
+  // work PCs, GPU blocklists, low-power modes). We show a static glow instead
+  // of letting Three.js throw and take the whole site down.
+  const [noWebGL, setNoWebGL] = useState(false);
 
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -29,13 +33,21 @@ export default function HeroCanvas() {
     );
     camera.position.z = 8;
 
-    // Use the existing <canvas> element — no appendChild needed
-    const renderer = new THREE.WebGLRenderer({
-      canvas,
-      antialias: false,
-      alpha: false,
-      powerPreference: "high-performance",
-    });
+    // Use the existing <canvas> element — no appendChild needed.
+    // WebGLRenderer throws when no WebGL context is available; catch it so the
+    // background falls back to a static glow instead of a full-page error.
+    let renderer: THREE.WebGLRenderer;
+    try {
+      renderer = new THREE.WebGLRenderer({
+        canvas,
+        antialias: false,
+        alpha: false,
+        powerPreference: "high-performance",
+      });
+    } catch {
+      setNoWebGL(true);
+      return;
+    }
     renderer.setSize(canvas.offsetWidth, canvas.offsetHeight, false);
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
 
@@ -156,6 +168,20 @@ export default function HeroCanvas() {
       renderer.dispose();
     };
   }, []);
+
+  if (noWebGL) {
+    return (
+      <div
+        aria-hidden="true"
+        className="absolute inset-0 z-0 pointer-events-none"
+        style={{
+          opacity: 0.65,
+          background:
+            "radial-gradient(ellipse at 75% 25%, rgba(227,0,15,0.22), transparent 55%), radial-gradient(ellipse at 20% 80%, rgba(102,0,5,0.35), transparent 60%), #000",
+        }}
+      />
+    );
+  }
 
   return (
     <canvas
