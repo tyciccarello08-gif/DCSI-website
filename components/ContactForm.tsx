@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useForm } from "react-hook-form";
 import { Send, CheckCircle, AlertCircle, Clock } from "lucide-react";
-import { BUSINESS, CONTACT, FORM_SERVICES } from "@/lib/constants";
+import { BUSINESS, CONTACT, FORM_SERVICES, HEARD_ABOUT_OPTIONS } from "@/lib/constants";
 import { readLeadSource, trackEvent } from "@/lib/analytics";
 
 type FormService = (typeof FORM_SERVICES)[number];
@@ -32,6 +32,8 @@ interface FormData {
   email: string;
   service: string;
   message: string;
+  /** "How did you hear about us?" Optional; one of HEARD_ABOUT_OPTIONS or "". */
+  heardAbout: string;
   /** Honeypot — hidden from humans, so any value means a bot filled it. */
   company: string;
 }
@@ -273,6 +275,23 @@ export default function ContactForm({
             <option value="">Select a service...</option>
             {FORM_SERVICES.map((s) => (
               <option key={s} value={s}>{s}</option>
+            ))}
+          </select>
+        </div>
+
+        {/* How did you hear about us? Optional, so it never costs a lead. */}
+        <div>
+          <label className="block font-montserrat font-semibold text-text-secondary text-xs uppercase tracking-wider mb-2">
+            How Did You Hear About Us?{" "}
+            <span className="normal-case tracking-normal font-normal">(optional)</span>
+          </label>
+          <select
+            {...register("heardAbout")}
+            className="w-full bg-bg-secondary border border-border focus:border-accent rounded-lg px-4 py-3 text-text-primary font-inter text-sm outline-none transition-colors appearance-none"
+          >
+            <option value="">Select one...</option>
+            {HEARD_ABOUT_OPTIONS.map((o) => (
+              <option key={o} value={o}>{o}</option>
             ))}
           </select>
         </div>
