@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { Resend } from "resend";
 import { verifyFormToken } from "@/lib/form-token";
-import { BUSINESS, CONTACT, FORM_SERVICES } from "@/lib/constants";
+import { BUSINESS, CONTACT, FORM_SERVICES, HEARD_ABOUT_OPTIONS } from "@/lib/constants";
 import { smsEnabled, isOfficeOpen, sendText, toUsE164 } from "@/lib/sms";
 
 // ── Resend client (server-side only) ─────────────────────────────────────────
@@ -37,6 +37,7 @@ function isRateLimited(ip: string): boolean {
 
 // ── Input validation constants ────────────────────────────────────────────────
 const ALLOWED_SERVICES = new Set<string>(FORM_SERVICES);
+const ALLOWED_HEARD_ABOUT = new Set<string>(HEARD_ABOUT_OPTIONS);
 
 const EMAIL_REGEX = /^[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}$/;
 const PHONE_REGEX = /^[\d\s\-().+]{7,20}$/;
@@ -224,7 +225,7 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: "Invalid request body." }, { status: 400 });
   }
 
-  const { name, phone, email, service, message, company, elapsedMs, formToken, page, source } =
+  const { name, phone, email, service, message, company, elapsedMs, formToken, page, source, heardAbout } =
     body as Record<string, unknown>;
 
   // ── Honeypot ────────────────────────────────────────────────────────────────
@@ -277,6 +278,10 @@ export async function POST(req: NextRequest) {
     typeof email === "string" && email.trim() ? email.trim().toLowerCase() : null;
   const safePage = cleanString(page, 200);
   const leadSource = readSource(source);
+  // Unknown values are dropped rather than rejected: the field is optional and
+  // only ever shown in the email.
+  const safeHeardAbout =
+    typeof heardAbout === "string" && ALLOWED_HEARD_ABOUT.has(heardAbout) ? heardAbout : null;
   const safeService = service && typeof service === "string" ? service : null;
   const safeMessage = message && typeof message === "string" ? message.trim() : null;
 
@@ -381,6 +386,7 @@ export async function POST(req: NextRequest) {
           <div style="margin-top: 24px; padding-top: 16px; border-top: 1px solid #1F2937;">
             <p style="color: #9CA3AF; font-size: 12px; margin: 0 0 8px; text-transform: uppercase; letter-spacing: 0.08em;">Lead source</p>
             <table style="width: 100%; border-collapse: collapse;">
+              ${sourceRow("They said", safeHeardAbout ?? "Didn't say")}
               ${sourceRow("Channel", leadSource?.channel ?? "Unknown")}
               ${sourceRow("Form on page", safePage)}
               ${sourceRow("Landing page", leadSource?.landingPage ?? null)}

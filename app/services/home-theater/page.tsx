@@ -12,7 +12,7 @@ import { faqSchema, pageMetadata, serviceSchema } from "@/lib/seo";
 const PATH = "/services/home-theater";
 
 export const metadata = pageMetadata({
-  title: "Home Theater Installation in Tampa & Lutz",
+  title: "Home Theater Design & Installation in Tampa & Lutz",
   description:
     "Home theater rooms and media walls — projector and screen installation, TV mounting, surround sound, and hidden wiring. Hillsborough & Pasco, FL.",
   path: PATH,

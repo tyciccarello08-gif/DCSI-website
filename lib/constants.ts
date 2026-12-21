@@ -1206,6 +1206,28 @@ export const FORM_SERVICES = [
   "Other",
 ] as const;
 
+/**
+ * "How did you hear about us?" on the contact form. Optional for the visitor.
+ * The answer is printed in the lead email next to the tracked channel, which
+ * catches what link tracking can't: someone who saw a Facebook post, then came
+ * back days later by typing the address or searching the name.
+ */
+export const HEARD_ABOUT_OPTIONS = [
+  "Google search",
+  "Google Maps / reviews",
+  "Facebook",
+  "Nextdoor",
+  "Instagram / TikTok / YouTube",
+  "Friend, family, or neighbor",
+  "Realtor",
+  "Builder or contractor",
+  "HOA or property manager",
+  "Insurance agent",
+  "Saw a DCSI truck or sign",
+  "Already a DCSI customer",
+  "Other",
+] as const;
+
 export const TESTIMONIALS = [
   {
     quote:

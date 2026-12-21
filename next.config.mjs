@@ -34,6 +34,20 @@ const nextConfig = {
     formats: ["image/avif", "image/webp"],
   },
 
+  // Old pages from the previous site that Google still tries to crawl (Search
+  // Console lists them as 404s). Permanent redirects pass their links and
+  // history to the closest page on the current site.
+  async redirects() {
+    return [
+      { source: "/index.html", destination: "/", permanent: true },
+      { source: "/current-projects.html", destination: "/", permanent: true },
+      { source: "/flat-panel-installs.html", destination: "/services/home-theater", permanent: true },
+      { source: "/FREE_ADT_System.html", destination: "/services/alarm-monitoring-takeover", permanent: true },
+      { source: "/burglar-alarm-faq.html", destination: "/resources/burglar-alarm-faq", permanent: true },
+      { source: "/home-security-safety-tips.html", destination: "/resources/safety-tips", permanent: true },
+    ];
+  },
+
   async headers() {
     return [
       ...(isPreview
