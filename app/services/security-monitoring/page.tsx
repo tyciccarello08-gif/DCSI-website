@@ -14,7 +14,7 @@ import { faqSchema, pageMetadata, serviceSchema } from "@/lib/seo";
 const PATH = "/services/security-monitoring";
 
 export const metadata = pageMetadata({
-  title: "Security Systems & 24/7 Monitoring in Tampa Bay",
+  title: "Burglar Alarm Systems & 24/7 Monitoring in Tampa Bay",
   description:
     "Custom residential and commercial burglar alarm systems with 24/7 in-house monitoring — not an outsourced call center. Hillsborough & Pasco, FL.",
   path: PATH,
@@ -61,6 +61,10 @@ const FEATURES = [
 
 const FAQS = [
   {
+    q: "What does a burglar alarm system include?",
+    a: "A control panel and keypad, door and window contacts on the entry points, motion detectors covering the main paths through the house or building, and a siren, all reporting over cellular to a 24/7 monitoring center. Glass-break sensors, smoke and carbon monoxide detectors, cameras, and a phone app are added to suit the property. We design each system on site rather than selling a fixed package, so you pay for coverage the building actually needs.",
+  },
+  {
     q: "Who monitors DCSI alarm systems?",
     a: "Our own team, from our monitoring center in Lutz. Many companies that sell alarm monitoring in Florida resell a third-party wholesale center; we don't. The people who answer your alarm work for the company that installed it and can see your account history.",
   },
@@ -92,7 +96,7 @@ export default function SecurityMonitoringPage() {
       <JsonLd data={[serviceSchema(PATH), faqSchema(FAQS, PATH)]} />
       <HeroBanner
         breadcrumbs={<Breadcrumbs trail={[{ name: "Security & Monitoring", path: PATH }]} />}
-        title="Security Systems & 24/7 Monitoring in Tampa Bay"
+        title="Burglar Alarm Systems & 24/7 Monitoring in Tampa Bay"
         subtitle="Custom residential and commercial security solutions with in-house monitoring — protecting Tampa Bay families and businesses around the clock."
         ctaText="Get a Free Quote"
         ctaHref="#quote"

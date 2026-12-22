@@ -16,7 +16,7 @@ type Entry = {
  * These are real content dates; bump one when that page's text changes.
  */
 const SITE_UPDATED = "2026-10-24";
-const SERVICES_UPDATED = "2026-10-24";
+const SERVICES_UPDATED = "2026-12-22";
 const CITIES_UPDATED = "2026-10-30";
 const DCS_UPDATED = "2026-08-14";
 
