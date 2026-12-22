@@ -316,6 +316,9 @@ export const CITIES: City[] = [
       "Brandon combines a dense residential base with one of the larger retail and commercial corridors in Hillsborough County. Commercial work here is a real share of what we do: storefront and back-office camera coverage, employee access control, and monitored fire and burglary systems for small businesses along the SR-60 and Brandon Boulevard corridors.",
     proximity: "East of Tampa",
     tier: "core",
+    // Search Console shows Brandon searches lead with cameras ("security cameras
+    // in Brandon", "Brandon surveillance cameras"), so the title does too.
+    seoTitle: "Security Cameras & Alarm Systems in Brandon, FL",
   },
   {
     slug: "trinity",

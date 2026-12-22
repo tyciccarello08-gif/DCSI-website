@@ -16,7 +16,7 @@ const PATH = "/services/camera-systems";
 export const metadata = pageMetadata({
   title: "CCTV & Security Camera Installation in Tampa, FL",
   description:
-    "IP security camera and NVR installation for homes and businesses across Tampa, Hillsborough & Pasco Counties, FL. 4K options, phone viewing, free on-site quotes.",
+    "Security camera and CCTV installation for homes and businesses across Tampa, Hillsborough & Pasco, FL. Old DVR systems upgraded, 4K options, phone viewing, free on-site quotes.",
   path: PATH,
 });
 
@@ -66,6 +66,14 @@ const FAQS = [
   {
     q: "Do the cameras keep recording if the internet goes down?",
     a: "Yes. The systems we install record to a local recorder on site, so footage keeps being saved when the internet is out. Remote viewing pauses until the connection returns. With a battery backup on the recorder, recording also continues through short power outages.",
+  },
+  {
+    q: "Can you replace or upgrade an old DVR camera system?",
+    a: "Yes. An aging DVR with blurry analog cameras can usually be replaced with a modern recorder and sharper cameras, and where the existing coax runs are in good shape some of them can be reused, which keeps labor down. If the recorder still works and only a camera has failed, we will tell you that instead of selling a whole new system.",
+  },
+  {
+    q: "Do you install commercial surveillance systems?",
+    a: "Yes. Offices, retail stores, warehouses, restaurants, and HOA common areas across Tampa Bay. Business systems are planned around what you need to prove later: faces at the entrance, the register, the loading dock, plates in the parking lot. They are sized for how long you need footage kept, and can give managers or owners viewing access from their phones. Our commercial security page covers alarms and access control for the same buildings.",
   },
   {
     q: "Can cameras be tied into the alarm system?",

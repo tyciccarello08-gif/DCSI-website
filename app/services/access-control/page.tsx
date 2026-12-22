@@ -14,7 +14,7 @@ import { faqSchema, pageMetadata, serviceSchema } from "@/lib/seo";
 const PATH = "/services/access-control";
 
 export const metadata = pageMetadata({
-  title: "Access Control & Gate Systems in Tampa Bay",
+  title: "Commercial Access Control & Gate Systems in Tampa",
   description:
     "Fob, card, keypad, and phone-based access control for doors and gates, gate operators, and telephone-entry intercoms. Installed and serviced by DCSI of Lutz, FL.",
   path: PATH,
@@ -69,6 +69,10 @@ const FAQS = [
   {
     q: "Can access control tie into our cameras and alarm?",
     a: "Yes. When the access system, the cameras, and the alarm come from one installer, a door-forced or held-open event can arm a camera clip and notify the monitoring center, and the alarm can disarm by schedule or by credential.",
+  },
+  {
+    q: "Do you install access control for offices, hotels, and apartment buildings?",
+    a: "Yes. Employee entrances, back-of-house and storage doors, server and records rooms, parking gates, amenity rooms, and shared entry doors are all standard access control work, with each person's credential and schedule managed from one system. Hotel guest-room key-card locks are a separate kind of lock system from the building's access control. If you need those, tell us on the walkthrough and we will say plainly what we can and can't take on.",
   },
   {
     q: "Do you do access control for HOAs and CDDs?",
