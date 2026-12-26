@@ -18,7 +18,7 @@ type Entry = {
  */
 const SITE_UPDATED = "2026-10-24";
 const SERVICES_UPDATED = "2026-12-22";
-const CITIES_UPDATED = "2026-10-30";
+const CITIES_UPDATED = "2026-12-26";
 const DCS_UPDATED = "2026-08-14";
 
 const ROUTES: Entry[] = [
