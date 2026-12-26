@@ -183,6 +183,94 @@ Extended markets (24/7 monitoring; installation and service scheduled from Lutz)
 - [Burglary statistics](https://www.dcsisecurity.com/resources/burglary-statistics):
   National and Florida property crime figures, each attributed to its source
   (FBI UCR, DOJ, UNC Charlotte study).
+- [Stay, Away, Instant, Night: Alarm Arming Modes Explained](https://www.dcsisecurity.com/resources/alarm-arming-modes-explained):
+  What Stay, Away, Instant, Night, and Max do on a home alarm, which sensors each one watches, and which to use at bedtime, on vacation, or with pets.
+- [Who Should Be on Your Alarm Call List?](https://www.dcsisecurity.com/resources/alarm-call-list):
+  Florida law makes alarm companies try to reach you before calling police on most burglar alarms. How to build a call list that gets the right result.
+- [Why Is My Alarm Keypad Beeping? How to Track It Down](https://www.dcsisecurity.com/resources/alarm-keypad-beeping):
+  An alarm keypad that beeps every few seconds or minutes is reporting a trouble, not an alarm. Match the beep pattern to its cause and stop it properly.
+- [What "FC" or "Comm Failure" Means on an Alarm Keypad](https://www.dcsisecurity.com/resources/alarm-keypad-fc-failure-to-communicate):
+  FC or COMM FAILURE means your alarm panel tried to reach a monitoring center and failed. The common causes, how to check, and how to stop it.
+- [Open and Close Reports: Know Who Locked Up and When](https://www.dcsisecurity.com/resources/alarm-open-close-reports):
+  What alarm open and close reports show, how supervised schedules flag a store that didn't open or close, and how to set up employee codes that mean something.
+- [How to Replace the Backup Battery in a Home Alarm Panel](https://www.dcsisecurity.com/resources/alarm-panel-battery-replacement):
+  Replace a home alarm panel's 12-volt backup battery safely. How to match the battery, swap it without a false alarm, and what to do if the warning stays.
+- [Do You Need an Alarm Permit in Tampa, Pasco, or Pinellas?](https://www.dcsisecurity.com/resources/alarm-permit-tampa-bay):
+  Alarm registration and false alarm fines differ by agency around Tampa Bay. What Tampa, Hillsborough, Pasco, Pinellas, and Lakeland each publish, with sources.
+- [How to Bypass a Zone So Your Alarm Will Arm](https://www.dcsisecurity.com/resources/bypass-alarm-zone):
+  Bypass a stuck door, window, or motion sensor on Honeywell Vista and DSC PowerSeries alarms so the rest of the system arms, and when you shouldn't.
+- [Security Camera Offline? A Troubleshooting Order That Works](https://www.dcsisecurity.com/resources/camera-offline-troubleshooting):
+  One camera down, all of them down, or only the phone app? Each points to a different fault. A step-by-step order for wired and Wi-Fi security cameras.
+- [How Many Cat6 Drops Does a New House Need? Room by Room](https://www.dcsisecurity.com/resources/cat6-drop-plan-new-home):
+  A room-by-room Cat6 wiring plan for a new Florida home, including the drops people forget: Wi-Fi access points, cameras, the garage, and the TV wall.
+- [Cat6, Cat6A, or Fiber: What to Put in Your Walls](https://www.dcsisecurity.com/resources/cat6-vs-cat6a-vs-fiber):
+  Cat6 handles 10-gigabit up to about 180 feet, so is Cat6A worth it at home? A plain comparison, with the two places where fiber makes sense.
+- [How to Fix a "Check" or "Not Ready" Zone on Your Alarm](https://www.dcsisecurity.com/resources/check-zone-on-alarm-keypad):
+  Alarm won't arm because of a zone fault? How to find which door, window, or motion detector is causing it and the simple fixes to try in order.
+- [Church Security: Welcoming on Sunday, Locked on Monday](https://www.dcsisecurity.com/resources/church-security-systems):
+  A practical security plan for churches: unlocking schedules, children's check-in areas, cameras, volunteers and keys, offerings, and AV equipment.
+- [Community Gate Entry: Codes, Fobs, Tags, Apps, or Plates?](https://www.dcsisecurity.com/resources/community-gate-entry-options):
+  Compare gate entry options for an HOA or CDD: shared codes, fobs, windshield tags, phone apps, and plate readers, with the drawbacks of each.
+- [Where to Put Dolby Atmos Ceiling Speakers](https://www.dcsisecurity.com/resources/dolby-atmos-ceiling-speaker-placement):
+  Where to place Atmos ceiling speakers for 5.1.2 and 5.1.4 layouts, with offsets worked out for 8, 9, and 10 foot ceilings, and what to do about lanai doors.
+- [DSC PowerSeries Trouble Light: What *2 Codes 1 to 8 Mean](https://www.dcsisecurity.com/resources/dsc-powerseries-trouble-codes):
+  Yellow triangle on your DSC PowerSeries keypad? Press *2 and read the number. What troubles 1 through 8 mean on PC1616, PC1832, and PC1864 panels.
+- [Does Installing an Alarm System Need a Permit in Florida?](https://www.dcsisecurity.com/resources/florida-alarm-installation-permit):
+  How Florida's low-voltage alarm permit label works under section 553.793: wireless systems are exempt, labels cost up to $40, and what owners should expect.
+- [Florida Pool Alarm Rules: Door Alarms, Covers, and Barriers](https://www.dcsisecurity.com/resources/florida-pool-alarm-requirements):
+  New Florida home pools need at least one approved safety feature. What counts under chapter 515, including 85 dB door alarms and ASTM F2208 pool alarms.
+- [Florida Security Camera Laws for Homes and Businesses](https://www.dcsisecurity.com/resources/florida-security-camera-laws):
+  Florida treats camera video and audio very differently. What sections 934.03 and 810.145 say about recording, neighbors, employees, signs, and tenants.
+- [Automatic Gate Safety: What UL 325 Requires](https://www.dcsisecurity.com/resources/gate-entrapment-protection):
+  UL 325 calls for two means of entrapment protection on most automatic gates. What photo eyes, edges, and monitoring do, and how to check your own gate.
+- [Automatic Gate Won't Open or Close? What to Check First](https://www.dcsisecurity.com/resources/gate-wont-open):
+  Driveway or community gate stuck open or shut? Check power, photo eyes, the keypad, and the loop in order, and learn how to release it by hand safely.
+- [HOA Cameras and Gate Logs: What Florida Boards Should Decide](https://www.dcsisecurity.com/resources/hoa-camera-and-gate-records):
+  Florida HOA boards that run cameras or a gate hold sensitive records. What chapter 720 says about guest information and bids, plus policy points to adopt.
+- [Home Theater Prewire Checklist](https://www.dcsisecurity.com/resources/home-theater-prewire-checklist):
+  The cables, conduit, outlets, and backing to install before drywall for a home theater or media room, listed by wall so you can walk the room with it.
+- [How to Add, Change, or Delete Codes on a Honeywell Vista Alarm](https://www.dcsisecurity.com/resources/honeywell-alarm-user-codes):
+  Keypad steps to add, change, and delete user codes on Honeywell Vista-15P and Vista-20P alarms, change the master code, and what to do if you don't have it.
+- [Access Control for Hotels and Apartment Buildings](https://www.dcsisecurity.com/resources/hotel-apartment-access-control):
+  Access control for hotels and apartment buildings in the Tampa area: guest cards, resident fobs, elevators, amenity doors, vendors, and turnover.
+- [Can a Security Camera Read License Plates?](https://www.dcsisecurity.com/resources/license-plate-cameras):
+  Why ordinary security cameras can't read plates at night, what a dedicated license plate camera needs, and where to mount one on a driveway or HOA gate.
+- [Where to Put the Low-Voltage Panel in a New Home](https://www.dcsisecurity.com/resources/low-voltage-panel-location):
+  Pick the right spot for a structured wiring panel. Why the garage is a poor choice in Florida, what size to ask for, and the outlets and airflow it needs.
+- [Magnetic Lock or Electric Strike: Which Belongs on Your Door?](https://www.dcsisecurity.com/resources/maglock-vs-electric-strike):
+  Electric strike or magnetic lock? How each works, what happens in a power cut, and the exit rules that apply to maglocks before you put one on a door.
+- [Security for Medical and Dental Offices](https://www.dcsisecurity.com/resources/medical-office-security):
+  Cameras, alarms, and door access for medical and dental offices: protecting records and medication without putting a camera where it doesn't belong.
+- [You Bought a House With an Alarm on the Wall. Now What?](https://www.dcsisecurity.com/resources/moved-into-house-with-alarm-system):
+  Bought a home with an existing alarm system? How to tell if it works, who it reports to, what you own, and whether it can be reused or taken over.
+- [Putting a TV and Speakers on a Florida Lanai](https://www.dcsisecurity.com/resources/outdoor-tv-lanai-guide):
+  Can a regular TV survive on a Florida lanai? How shade, salt, humidity, and lightning change the choice, plus outdoor speaker layout and wiring tips.
+- [Projector Screen Size and Viewing Distance Chart](https://www.dcsisecurity.com/resources/projector-screen-size-chart):
+  Match projector screen size to your seating distance. A chart for 100 to 150 inch screens with viewing angles, throw distance math, and screen height.
+- [Replacing an Old DVR: Can You Keep the Cameras and Cable?](https://www.dcsisecurity.com/resources/replace-old-dvr-camera-system):
+  Upgrade an aging DVR camera system. When old coax cable can be reused, HD-over-coax vs. IP cameras, and a decision table for homes and Tampa businesses.
+- [Restaurant Security: Cameras, Alarms, and the Back Door](https://www.dcsisecurity.com/resources/restaurant-security-systems):
+  Security planning for restaurants and bars: register and bar cameras, back door control, cooler alarms, closing routines, and what to buy first.
+- [Which Security Camera Lens? 2.8mm vs 4mm vs 6mm vs 12mm](https://www.dcsisecurity.com/resources/security-camera-lens-guide):
+  A chart of how wide a 2.8mm, 4mm, 6mm, and 12mm security camera lens sees at 10, 20, and 40 feet, and how far each one can identify a face.
+- [Protecting Security Cameras From Lightning in Florida](https://www.dcsisecurity.com/resources/security-camera-lightning-protection):
+  How lightning and surges destroy camera systems without a direct hit, and what helps: surge protectors on cable, grounding, fiber, and battery backup.
+- [Why Your Security Camera Looks Bad at Night, and How to Fix It](https://www.dcsisecurity.com/resources/security-camera-night-vision):
+  Foggy, washed-out, or grainy night footage usually comes from spider webs, reflections, or infrared bounce. How to fix it, and when to choose a color camera.
+- [Self-Storage Facility Security: Gates, Units, and Cameras](https://www.dcsisecurity.com/resources/self-storage-security):
+  Plan security for a self-storage facility: tenant gate codes, late-payment lockouts, unit door alarms, camera placement, and lighting that helps.
+- [How High Should You Mount a TV? Chart by Screen Size](https://www.dcsisecurity.com/resources/tv-mounting-height):
+  TV mounting height by screen size, what changes for bedrooms and fireplaces, and how to anchor a TV to Florida concrete block walls.
+- [Honeywell Vista Keypad Messages and What They Mean](https://www.dcsisecurity.com/resources/vista-keypad-trouble-messages):
+  What CHECK, FC, bAt, AC LOSS, OC, bF and other Honeywell Vista-15P and Vista-20P keypad messages mean, and which ones you can fix yourself.
+- [Warehouse Security: Covering a Big Building Without Gaps](https://www.dcsisecurity.com/resources/warehouse-security-systems):
+  How to protect a warehouse or flex space: dock doors, long aisles, beam detectors, yard cameras, forklifts, and access control for shared buildings.
+- [Fixing Wi-Fi Dead Zones in a Concrete Block House](https://www.dcsisecurity.com/resources/wifi-dead-zones-block-homes):
+  Why concrete block, foil insulation, and stucco weaken Wi-Fi in Florida homes, and how to fix dead zones: router location, wired access points, and mesh.
+- [Wired (PoE) vs. Wi-Fi Security Cameras](https://www.dcsisecurity.com/resources/wired-vs-wifi-security-cameras):
+  PoE and Wi-Fi security cameras compared on reliability, installation, recording, and jamming, with a simple way to decide camera by camera.
+- [Alarm Sensor Low Battery: Which Battery and How to Change It](https://www.dcsisecurity.com/resources/wireless-alarm-sensor-low-battery):
+  Which battery fits your wireless alarm sensor, how long you have after the warning, and how to change it without setting off a tamper alarm.
 
 ## DCS (brand name)
 

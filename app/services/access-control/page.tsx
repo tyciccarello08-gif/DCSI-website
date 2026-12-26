@@ -4,6 +4,7 @@ import { KeyRound, Smartphone, DoorOpen, Phone, ScrollText, Clock } from "lucide
 import HeroBanner from "@/components/HeroBanner";
 import CTABanner from "@/components/CTABanner";
 import AreaLinks from "@/components/AreaLinks";
+import ServiceGuides from "@/components/ServiceGuides";
 import QuoteSection from "@/components/QuoteSection";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqAccordion from "@/components/FaqAccordion";
@@ -170,6 +171,7 @@ export default function AccessControlPage() {
         <FaqAccordion faqs={FAQS} heading="Access Control Questions" />
       </section>
 
+      <ServiceGuides path="/services/access-control" />
       <AreaLinks service="Access Control & Gates" />
 
       <QuoteSection

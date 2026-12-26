@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
-import { CITIES, DCS_PAGES, RESOURCES, SITE_URL } from "@/lib/constants";
+import { CITIES, DCS_PAGES, SITE_URL } from "@/lib/constants";
+import { ALL_RESOURCES } from "@/lib/guides";
 
 type Entry = {
   path: string;
@@ -68,11 +69,11 @@ const ROUTES: Entry[] = [
     lastModified: DCS_UPDATED,
   })),
 
-  // Resources — driven from the RESOURCES registry so a new guide can't be
+  // Resources — driven from the ALL_RESOURCES registry so a new guide can't be
   // published without a sitemap entry, and each carries its own modified date.
   // The cost guide targets the highest-intent query on the site.
-  { path: "/resources", priority: 0.7, changeFrequency: "monthly", lastModified: SITE_UPDATED },
-  ...RESOURCES.map((r) => ({
+  { path: "/resources", priority: 0.7, changeFrequency: "monthly", lastModified: "2026-12-26" },
+  ...ALL_RESOURCES.map((r) => ({
     path: `/resources/${r.slug}`,
     priority: r.slug === "security-system-cost" ? 0.8 : r.category === "Basics" ? 0.5 : 0.7,
     changeFrequency: "yearly" as const,

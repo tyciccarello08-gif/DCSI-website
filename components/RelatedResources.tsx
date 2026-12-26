@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { RESOURCES } from "@/lib/constants";
+import { ALL_RESOURCES } from "@/lib/guides";
 
 /**
  * "Keep reading" grid at the foot of each guide.
@@ -8,7 +8,7 @@ import { RESOURCES } from "@/lib/constants";
  * Guides were previously reachable only from the nav menu, which made them
  * near-orphans to a crawler and dead ends to a reader. Each guide names the two
  * or three that a person reading it is most likely to need next; `slugs` are
- * resolved against RESOURCES so a renamed guide updates everywhere.
+ * resolved against ALL_RESOURCES so a renamed guide updates everywhere.
  */
 export default function RelatedResources({
   slugs,
@@ -18,8 +18,8 @@ export default function RelatedResources({
   heading?: string;
 }) {
   const items = slugs
-    .map((s) => RESOURCES.find((r) => r.slug === s))
-    .filter((r): r is (typeof RESOURCES)[number] => Boolean(r));
+    .map((s) => ALL_RESOURCES.find((r) => r.slug === s))
+    .filter((r): r is (typeof ALL_RESOURCES)[number] => Boolean(r));
 
   return (
     <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20">

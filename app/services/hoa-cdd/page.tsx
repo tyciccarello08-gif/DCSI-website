@@ -4,6 +4,7 @@ import { Camera, Shield, Key, Bell, Users, Wrench } from "lucide-react";
 import HeroBanner from "@/components/HeroBanner";
 import CTABanner from "@/components/CTABanner";
 import AreaLinks from "@/components/AreaLinks";
+import ServiceGuides from "@/components/ServiceGuides";
 import QuoteSection from "@/components/QuoteSection";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqAccordion from "@/components/FaqAccordion";
@@ -305,6 +306,7 @@ export default function HoaCddPage() {
         </p>
       </section>
 
+      <ServiceGuides path="/services/hoa-cdd" />
       <AreaLinks service="HOA & CDD Security" />
 
       <QuoteSection

@@ -3,6 +3,7 @@ import { Speaker, Sun, Sliders, Smartphone, Layers, Volume2 } from "lucide-react
 import HeroBanner from "@/components/HeroBanner";
 import CTABanner from "@/components/CTABanner";
 import AreaLinks from "@/components/AreaLinks";
+import ServiceGuides from "@/components/ServiceGuides";
 import QuoteSection from "@/components/QuoteSection";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import JsonLd from "@/components/JsonLd";
@@ -185,6 +186,7 @@ export default function WholeHomeAudioPage() {
         </div>
       </section>
 
+      <ServiceGuides path="/services/whole-home-audio" />
       <AreaLinks service="Whole-Home Audio" />
 
       <QuoteSection

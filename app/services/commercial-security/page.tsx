@@ -4,6 +4,7 @@ import { Bell, Camera, KeyRound, ClipboardList, Flame, Thermometer } from "lucid
 import HeroBanner from "@/components/HeroBanner";
 import CTABanner from "@/components/CTABanner";
 import AreaLinks from "@/components/AreaLinks";
+import ServiceGuides from "@/components/ServiceGuides";
 import QuoteSection from "@/components/QuoteSection";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqAccordion from "@/components/FaqAccordion";
@@ -218,6 +219,7 @@ export default function CommercialSecurityPage() {
         </div>
       </section>
 
+      <ServiceGuides path="/services/commercial-security" />
       <AreaLinks service="Commercial Security" />
 
       <QuoteSection
