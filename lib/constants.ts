@@ -902,7 +902,19 @@ export interface Resource {
   slug: string;
   title: string;
   blurb: string;
-  category: "Buying & Cost" | "Monitoring" | "Florida Homes" | "Cameras" | "Business" | "Boards & Builders" | "Basics";
+  category:
+    | "Buying & Cost"
+    | "Monitoring"
+    | "Keypad & Panel Help"
+    | "Florida Homes"
+    | "Local Rules"
+    | "Cameras"
+    | "Business"
+    | "Access & Gates"
+    | "Boards & Builders"
+    | "Wiring & Wi-Fi"
+    | "Theater & Audio"
+    | "Basics";
   published: string;
   modified: string;
 }

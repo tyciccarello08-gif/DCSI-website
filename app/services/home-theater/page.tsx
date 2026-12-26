@@ -3,6 +3,7 @@ import { Projector, Tv, Volume2, Cable, Settings, Wrench } from "lucide-react";
 import HeroBanner from "@/components/HeroBanner";
 import CTABanner from "@/components/CTABanner";
 import AreaLinks from "@/components/AreaLinks";
+import ServiceGuides from "@/components/ServiceGuides";
 import QuoteSection from "@/components/QuoteSection";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import JsonLd from "@/components/JsonLd";
@@ -233,6 +234,7 @@ export default function HomeTheaterPage() {
         </div>
       </section>
 
+      <ServiceGuides path="/services/home-theater" />
       <AreaLinks service="Home Theater" />
 
       <QuoteSection

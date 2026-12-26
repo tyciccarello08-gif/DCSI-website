@@ -4,7 +4,8 @@ import HeroBanner from "@/components/HeroBanner";
 import CTABanner from "@/components/CTABanner";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import JsonLd from "@/components/JsonLd";
-import { CONTACT, RESOURCES, type Resource } from "@/lib/constants";
+import { CONTACT, type Resource } from "@/lib/constants";
+import { ALL_RESOURCES } from "@/lib/guides";
 import { ORG_ID, WEBSITE_ID, abs, pageMetadata } from "@/lib/seo";
 
 const PATH = "/resources";
@@ -19,10 +20,15 @@ export const metadata = pageMetadata({
 const CATEGORY_ORDER: Resource["category"][] = [
   "Buying & Cost",
   "Monitoring",
+  "Keypad & Panel Help",
   "Florida Homes",
+  "Local Rules",
   "Cameras",
   "Business",
+  "Access & Gates",
   "Boards & Builders",
+  "Wiring & Wi-Fi",
+  "Theater & Audio",
   "Basics",
 ];
 
@@ -42,8 +48,8 @@ const collectionSchema = {
   publisher: { "@id": ORG_ID },
   mainEntity: {
     "@type": "ItemList",
-    numberOfItems: RESOURCES.length,
-    itemListElement: RESOURCES.map((r, i) => ({
+    numberOfItems: ALL_RESOURCES.length,
+    itemListElement: ALL_RESOURCES.map((r, i) => ({
       "@type": "ListItem",
       position: i + 1,
       name: r.title,
@@ -68,7 +74,7 @@ export default function ResourcesHubPage() {
 
       <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20 space-y-16">
         {CATEGORY_ORDER.map((category) => {
-          const items = RESOURCES.filter((r) => r.category === category);
+          const items = ALL_RESOURCES.filter((r) => r.category === category);
           if (!items.length) return null;
           return (
             <div key={category}>

@@ -4,6 +4,7 @@ import { Building2, Wifi, Shield, Camera, Speaker, Plug } from "lucide-react";
 import HeroBanner from "@/components/HeroBanner";
 import CTABanner from "@/components/CTABanner";
 import AreaLinks from "@/components/AreaLinks";
+import ServiceGuides from "@/components/ServiceGuides";
 import QuoteSection from "@/components/QuoteSection";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqAccordion from "@/components/FaqAccordion";
@@ -142,6 +143,7 @@ export default function NewConstructionPage() {
         </p>
       </section>
 
+      <ServiceGuides path="/services/new-construction" />
       <AreaLinks service="New Construction Pre-Wire" />
 
       <QuoteSection

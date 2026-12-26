@@ -3,6 +3,7 @@ import { ClipboardCheck, Radio, KeyRound, FileText, CheckCircle2, XCircle } from
 import HeroBanner from "@/components/HeroBanner";
 import CTABanner from "@/components/CTABanner";
 import AreaLinks from "@/components/AreaLinks";
+import ServiceGuides from "@/components/ServiceGuides";
 import QuoteSection from "@/components/QuoteSection";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqAccordion from "@/components/FaqAccordion";
@@ -202,6 +203,7 @@ export default function MonitoringTakeoverPage() {
         </div>
       </section>
 
+      <ServiceGuides path="/services/alarm-monitoring-takeover" />
       <AreaLinks service="Monitoring Takeovers" />
 
       <QuoteSection
